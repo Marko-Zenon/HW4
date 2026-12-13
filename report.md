@@ -6,14 +6,6 @@ course: Artificial Intelligence · UCU
 date: 2026-12-12
 ---
 
-
----
-title: Homework 4 -- Ukrainian School Math with Small LLMs | HW4 | UCU AI 2026
-author: Peleshko Marko-Zenon
-course: Artificial Intelligence · UCU
-date: 2026-12-12
----
-
 ## 1. Introduction and Dataset
 
 The aim of this work is to improve the ability of an LLM to solve fifth-grade mathematical problems in Ukrainian.
