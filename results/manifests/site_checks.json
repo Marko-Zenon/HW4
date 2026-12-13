@@ -1,0 +1,23 @@
+{
+  "relative_links_checked": [
+    "assets/css/style.css",
+    "./",
+    "#report",
+    "#",
+    "assets/js/app.js",
+    "Homework_4.ipynb",
+    "report.md",
+    "results/manifests/source_inventory.json",
+    "results/manifests/kaggle/environment.json",
+    "results/metrics/final_comparison.csv",
+    "results/metrics/e12_validation.csv",
+    "results/manifests/artifact_audit.json",
+    "results/metrics/local_mamay.csv",
+    "results/manifests/kaggle/e12_policy.json",
+    "results/manifests/kaggle/e12_test_gate.json",
+    "results/model_card_proposed.txt"
+  ],
+  "local_http_files": 4,
+  "report_and_core_match_HEAD": true,
+  "browser_rendering_executed": false
+}

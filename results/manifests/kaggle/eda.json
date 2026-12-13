@@ -1,0 +1,24 @@
+{
+  "answer_types": {
+    "integer": 1366,
+    "decimal": 136,
+    "fraction": 24
+  },
+  "statement_characters": {
+    "count": 1526.0,
+    "mean": 44.916120576671034,
+    "std": 32.862907122571535,
+    "min": 11.0,
+    "25%": 19.0,
+    "50%": 31.0,
+    "75%": 64.0,
+    "max": 189.0
+  },
+  "available": {
+    "hints": 1526,
+    "steps": 728,
+    "typical_errors": 1526
+  },
+  "exact_duplicate_extras": 0,
+  "normalized_duplicate_extras": 0
+}

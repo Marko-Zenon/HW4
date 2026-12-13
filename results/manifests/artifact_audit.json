@@ -1,0 +1,113 @@
+{
+  "source_fingerprints": {
+    "current_training": "a2bc92cda84f3b123fed35203a017129e46f50af22c9f96aa0cb3307517c015d",
+    "historical_training": "a2bc92cda84f3b123fed35203a017129e46f50af22c9f96aa0cb3307517c015d",
+    "current_e12": "865f377a5a50f0488dea50947f2af60ac4dfeb68605f12e1fc653773f3aaf112",
+    "historical_e12": "865f377a5a50f0488dea50947f2af60ac4dfeb68605f12e1fc653773f3aaf112"
+  },
+  "kaggle": {
+    "E01": {
+      "n": 306,
+      "correct": 134,
+      "model": "google/gemma-3-4b-it",
+      "manifest": "95c6b3febf2f8f076dda98e54869896c907d35f4cb51ecf0c4e85bfb5dc1b154"
+    },
+    "E02": {
+      "n": 306,
+      "correct": 256,
+      "model": "google/gemma-3-4b-it",
+      "manifest": "1cf9306a1f296fe27c1c0d5f2cf401fe2d35bca46c956b211d6bf1600eb608f9"
+    },
+    "E03": {
+      "n": 306,
+      "correct": 226,
+      "model": "google/gemma-3-4b-it",
+      "manifest": "0013fac6a46a9b840e2939f8c196624b62c914560590c188941a9ac5061ea86c"
+    },
+    "E04": {
+      "n": 306,
+      "correct": 86,
+      "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+      "manifest": "1e25a90bb7574f45f331ccba118f60697f8154a13c5280a530c002296d3a9f4f"
+    },
+    "E05": {
+      "n": 306,
+      "correct": 239,
+      "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+      "manifest": "847ca856448114035a9214a9c6a5b99bec342fc851c9a84fe27ed24b011b6d97"
+    },
+    "E06": {
+      "n": 306,
+      "correct": 233,
+      "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+      "manifest": "c4097253de80834f215bdc2daaaf4cd139ce3ccdce328b0b96b84484adc07f51"
+    },
+    "E07": {
+      "n": 306,
+      "correct": 287,
+      "model": "google/gemma-3-4b-it",
+      "manifest": "d01b5be25dbf27b9f11505ff2d51cbe62fbaa29889f584e7604371f3066b47b3"
+    },
+    "E08": {
+      "n": 306,
+      "correct": 201,
+      "model": "google/gemma-3-4b-it",
+      "manifest": "9c6439e95bc909275e8611a38b2f6cad481be4aee8d5840779fcf7e98ac2bf6b"
+    }
+  },
+  "teacher": {
+    "processed": 1220,
+    "accepted": 795,
+    "train_only": true,
+    "verified_digest": "82ab2614efd4a89ce64c00dab968fec31a011de2e6f1a8a7d88f8c1c95454134"
+  },
+  "e12": [
+    {
+      "k": 1,
+      "n": 306,
+      "baseline_correct": 287,
+      "boosted_correct": 288,
+      "baseline_accuracy": 0.9379084967320261,
+      "boosted_accuracy": 0.9411764705882353,
+      "corrected": 5,
+      "broken": 4,
+      "selected": 58,
+      "gain_pp": 0.32679738562091387
+    },
+    {
+      "k": 3,
+      "n": 306,
+      "baseline_correct": 287,
+      "boosted_correct": 285,
+      "baseline_accuracy": 0.9379084967320261,
+      "boosted_accuracy": 0.9313725490196079,
+      "corrected": 6,
+      "broken": 8,
+      "selected": 58,
+      "gain_pp": -0.6535947712418277
+    }
+  ],
+  "selected_k": 1,
+  "selected_test_rows": 679,
+  "changed_test_answers": 130,
+  "submissions": {
+    "submission_1.csv": {
+      "rows": 3561,
+      "sha256": "fe6ec8b764dacf9822979f0d433089c5a6b6696de49df74ea39d382099598423"
+    },
+    "submission_2_fewshot.csv": {
+      "rows": 3561,
+      "sha256": "b596ff0349fd7c014fc2d6151864c0a0fb3e6c8ea3472939aa3e69719f094e5d"
+    }
+  },
+  "split_sha256": "502b51726060bf3f97c4a071de5f8b6611ea1711b6fc312ff4f0d7dbc903e323",
+  "adapter_sha256": "bff7dbb6d4127927640bbd19e1a60582b2b93527a6aa24e797603d81fcf43014",
+  "gpu_reexecuted": false,
+  "checks": "normalization, raw response parsing, exact match, manifests, cache order, training IDs, retrieval IDs, fallback, validation gate, both submissions",
+  "limitations": [
+    "Repeated validation-based routing and k selection can overfit validation.",
+    "Answer agreement and lightweight teacher checks do not prove reasoning correctness.",
+    "Kaggle leaderboard score and organizer-specific redistribution and AI disclosure rules require manual confirmation.",
+    "Archive timestamps support chronology but cannot establish every action outside saved notebooks."
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "teacher": "Qwen/Qwen3-4B",
+  "revision": "1cfa9a7208912126459214e8b04321603b3df60c",
+  "manifest": "76be98cde36b2738c198fb3114b56be781d032ed8b1d39689fd80500fd394abe",
+  "split": "502b51726060bf3f97c4a071de5f8b6611ea1711b6fc312ff4f0d7dbc903e323",
+  "processed": 1220,
+  "accepted": 795,
+  "rejected": 425,
+  "acceptance_rate": 0.6516393442622951,
+  "dataset_size": 795,
+  "dataset_sha256": "82ab2614efd4a89ce64c00dab968fec31a011de2e6f1a8a7d88f8c1c95454134",
+  "verification": "Exact normalized final answer, marked final line, textual and numeric work."
+}

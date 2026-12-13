@@ -1,0 +1,28 @@
+# Local environments, credentials, caches and retained originals
+.venv/
+.env
+.env.*
+!.env.example
+/hf_token
+**/token
+**/stored_tokens
+/.cache/
+/local_archive/
+/.runs/
+/data/
+/ukrainian-school-math-slm-hw4-ucu-ai-2026/
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+*.tmp
+# Private competition evidence and local model files
+/results/private/
+/checkpoints/
+/submissions/
+/hw4_backup/
+/hw4_results/
+*.zip
+*.safetensors
+*.bin
+*.pt
+*.pth

@@ -1,0 +1,6 @@
+run,experiment,model,strategy,n,correct,accuracy,adapter_sha256
+local RTX 3050,E04,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,zero,306,87,0.28431372549019607,
+local RTX 3050,E05,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,cot,306,248,0.8104575163398693,
+local RTX 3050,E06,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,pot,306,235,0.7679738562091504,
+local RTX 3050,E07,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,cot,306,287,0.9379084967320261,a3219dc69d6f8a2d0dfed8d320f80e8bfc7396a714b722e92ba2d5735d625b59
+local RTX 3050,E08,INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0,pot,306,159,0.5196078431372549,a3219dc69d6f8a2d0dfed8d320f80e8bfc7396a714b722e92ba2d5735d625b59

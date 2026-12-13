@@ -1,0 +1,18 @@
+{
+  "repo": "Marko-Zenon/Gemma-3-4B-IT-Ukrainian-Math-LoRA",
+  "revision": "0c0d263c870dbf1168494fafa4d81eb6baca067f",
+  "verified_at": "2026-12-12",
+  "combined_sha256": "bff7dbb6d4127927640bbd19e1a60582b2b93527a6aa24e797603d81fcf43014",
+  "files": {
+    "adapter_config.json": {
+      "bytes": 5396,
+      "remote_digest": "f646b15495ce88877ddbabecfbdac41213273b5d",
+      "matches_local": true
+    },
+    "adapter_model.safetensors": {
+      "bytes": 119280712,
+      "remote_digest": "ac852244fdab1e9d557052be4a32779670f0a09c0389764dd8862c9adf9e64a4",
+      "matches_local": true
+    }
+  }
+}

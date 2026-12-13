@@ -1,0 +1,93 @@
+{
+  "audited_on": "2026-12-12",
+  "rules_sources": [
+    {
+      "source": "https://github.com/ucu-ai-course/ucu-ai-hw-template",
+      "status": "README retrieved; matches original local README bytes",
+      "restriction": "Core index.html, assets and .github must be preserved"
+    },
+    {
+      "source": "User-provided original and finalization task instructions",
+      "status": "Available; used for model, teacher, split, report and final-inference requirements"
+    },
+    {
+      "source": "https://www.kaggle.com/competitions/ukrainian-school-math-slm-hw4-ucu-ai-2026/rules",
+      "status": "HTTP 200 JavaScript shell; full rule text unavailable. Public details endpoint returned 404."
+    }
+  ],
+  "findings": [
+    {
+      "kind": "checked",
+      "severity": "none observed",
+      "location": "Homework_4.ipynb sections 2, 10-13 and 21; private Kaggle split, teacher batches and token_lengths.json",
+      "evidence": "1220 training IDs and 306 validation IDs are disjoint. All 1220 Qwen rows are training IDs. All 795 retained training IDs match the verified dataset. Split hash checked against all model manifests.",
+      "action": "Preserve the original split and provenance."
+    },
+    {
+      "kind": "checked",
+      "severity": "none observed",
+      "location": "Homework_4.ipynb sections 16-19 and 21; third.ipynb cells 28,30,32,34 in local_archive",
+      "evidence": "TF-IDF fits 795 verified training statements. Every saved retrieved_id was recomputed and belongs to training. Query labels do not enter retrieval or prompts. Test CSV has no answer column. E12 uses the Gemma E07 adapter exclusively.",
+      "action": "Keep the frozen policy and training-only pool."
+    },
+    {
+      "kind": "methodological limitation",
+      "severity": "validation overfitting risk",
+      "location": "third.ipynb cell 28 weak_skills and cell 32 k selection; preserved in canonical sections 16 and 18",
+      "evidence": "Weak skills and k are chosen using the same 306 validation labels used for reported accuracy. E12-A gain is one additional correct answer.",
+      "action": "Document repeated validation use. Interpret 94.12% as selected validation accuracy. Confirm generalization with independently recorded leaderboard results."
+    },
+    {
+      "kind": "historical excluded experiment",
+      "severity": "permission unresolved",
+      "location": "local_archive/second.ipynb and local_archive/hw4_ensemble_results.zip",
+      "evidence": "Historical E10 routes between Gemma and Mamay. Its code and artifacts remain locally preserved. Canonical final inference has no ensemble path.",
+      "action": "Disclose the historical experiment if required. Confirm organizer terms before making any permission claim."
+    },
+    {
+      "kind": "rules unavailable",
+      "severity": "requires manual confirmation",
+      "location": "Competition rules URL and absence of an independent official assignment handout",
+      "evidence": "Accessible competition response did not include the complete rules. Public dataset/prediction redistribution and exact AI disclosure wording could not be verified.",
+      "action": "Keep competition rows and submissions private. Check official organizer instructions for redistribution and disclosure."
+    },
+    {
+      "kind": "manual deliverable",
+      "severity": "submission incomplete",
+      "location": "report.md",
+      "evidence": "Contents remain byte-identical to the initial template, including placeholder title and author.",
+      "action": "Student must independently complete the report and required metadata."
+    },
+    {
+      "kind": "local repository storage",
+      "severity": "local storage only",
+      "location": ".git/objects/99/tmp_obj_xe8dZr",
+      "evidence": "git count-objects reports an approximately 386 MiB temporary object. Largest reachable blob is approximately 217 KiB. No Git object was removed.",
+      "action": "No history rewrite performed. Any later Git housekeeping requires review."
+    }
+  ],
+  "chronology": {
+    "basis": "Original ZIP member timestamps, without timezone conversion",
+    "e12_validation_gate": [
+      2026,
+      12,
+      12,
+      11,
+      47,
+      18
+    ],
+    "first_e12_test_batch": [
+      2026,
+      12,
+      12,
+      11,
+      47,
+      54
+    ],
+    "interpretation": "Saved chronology and code order place validation selection before E12 test generation. Actions outside saved artifacts cannot be independently established."
+  },
+  "remote_changes_performed": false,
+  "expensive_experiments_reexecuted": false,
+  "report_sha256": "7c73bb940ca827734a3d07217a12f68b1ef680bb4a3f907b94f8522a0eb5cdc3",
+  "data_redistribution_policy": "Private until permission is established"
+}

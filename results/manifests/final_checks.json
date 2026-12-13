@@ -1,0 +1,59 @@
+{
+  "code_cells_passed": 36,
+  "public_checkout_without_data": "passed",
+  "public_checkout_with_data_no_private_cache": "passed",
+  "core_inference_AST_matches_original": true,
+  "training_source_matches_recorded_hash": true,
+  "e12_retrieval_prompt_source_matches_recorded_hash": true,
+  "flags": {
+    "INSTALL_DEPENDENCIES": false,
+    "RUN_BASELINES": false,
+    "RUN_TEACHER_GENERATION": false,
+    "RUN_FINETUNING": false,
+    "RUN_FINETUNED_EVALUATION": false,
+    "RUN_FEWSHOT_VALIDATION": false,
+    "RUN_FEWSHOT_TEST": false,
+    "DOWNLOAD_PUBLISHED_ADAPTER": false,
+    "RUN_TEST_INFERENCE": false,
+    "PUBLISH_TO_HF": false,
+    "RESTORE_ARCHIVES": false,
+    "RUN_PUBLISHED_SMOKE": false
+  },
+  "reviewable_file_count": 52,
+  "reviewable_bytes": 616459,
+  "largest_reviewable_files": [
+    {
+      "path": "Homework_4.ipynb",
+      "bytes": 317593
+    },
+    {
+      "path": "results/figures/training_distributions.png",
+      "bytes": 75767
+    },
+    {
+      "path": "results/figures/final_comparison.png",
+      "bytes": 34323
+    },
+    {
+      "path": "results/figures/full_mandatory.png",
+      "bytes": 27934
+    },
+    {
+      "path": "results/figures/full_baselines.png",
+      "bytes": 25853
+    },
+    {
+      "path": "results/manifests/kaggle/training_stats.json",
+      "bytes": 18490
+    }
+  ],
+  "credentials_found": 0,
+  "git_diff_check": "passed",
+  "report_preserved": true,
+  "gpu_runs_repeated": false,
+  "original_root_files_preserved": 14,
+  "original_archive_members_inspected": 5624,
+  "archive_count": 8,
+  "adapter_copies_hashed": 13,
+  "commits_or_pushes_performed": false
+}

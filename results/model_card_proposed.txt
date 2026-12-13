@@ -1,0 +1,17 @@
+Proposed addition to the existing Hugging Face Model Card. Local review draft.
+
+Fixed validation split, 306 rows, seed 42
+E07 fine-tuned Gemma CoT — 287/306, 93.79085%.
+E12-A, one retrieved training example — 288/306, 94.11765%.
+E12-B, three retrieved training examples — 285/306, 93.13725%.
+E12-A corrected 5 E07 errors and introduced 4, a net improvement of one problem.
+The original adapter weights are shared by E07 and E12.
+Character TF-IDF 2–4 is fitted on 795 verified training solutions.
+Candidates use the five skills below 90% E07 validation accuracy and extraction failures.
+Retrieval stays within the same skill and excludes identical statements.
+Malformed candidate extraction keeps E07. The validation gate selected one example.
+Repeated configuration selection on this validation split can overfit it.
+Kaggle leaderboard scores require independent manual confirmation.
+Base revision 093f9f388b31de276ce2de164bdc2081324b9767.
+Teacher Qwen/Qwen3-4B, training partition only.
+Original combined adapter SHA-256 bff7dbb6d4127927640bbd19e1a60582b2b93527a6aa24e797603d81fcf43014.

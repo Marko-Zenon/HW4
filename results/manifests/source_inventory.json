@@ -1,0 +1,155 @@
+{
+  "original_files": [
+    {
+      "path": "first.ipynb",
+      "bytes": 218923,
+      "sha256": "cad5afafd14939f05fc9f6c5fdf06207f4cacd6e783d52b577c0650cdc31d0aa"
+    },
+    {
+      "path": "notebook5224e9e120.ipynb",
+      "bytes": 245059,
+      "sha256": "272d398483039de8f0b428face9db42e93079793ce1da0ba8893d88ee63f61da"
+    },
+    {
+      "path": "third.ipynb",
+      "bytes": 133008,
+      "sha256": "ab6700cafc2fc09ceab0e081ab9bce3f8bc2df6d8f2d3919356c520681d65fbf"
+    },
+    {
+      "path": "second.ipynb",
+      "bytes": 41704,
+      "sha256": "81071922801bcd05be1445a57ab117994c266cd9226745efac2acee91a5f745a"
+    },
+    {
+      "path": "hw4_results_final.zip",
+      "bytes": 1935951,
+      "sha256": "1e10382feb784df8a07cda8d816dc0cf3578f9bcce848fdb72942a6351f46306"
+    },
+    {
+      "path": "hw4_mamay_local_results.zip",
+      "bytes": 1258592,
+      "sha256": "7bbef5d80a6244d56b6bc22128143b4b4a4aa562d16c292365eac255f0361be1"
+    },
+    {
+      "path": "hw4_mamay_adapter.zip",
+      "bytes": 118247422,
+      "sha256": "9c301f8dbd095d444e0eaba3dbf404367820c0a493b99174e996f20ebb1d8177"
+    },
+    {
+      "path": "hw4_ensemble_results.zip",
+      "bytes": 178633,
+      "sha256": "9ebe21e43e824300c158e833a36dacb284e3283963ffffc6ead33ed4375263e9"
+    },
+    {
+      "path": "hw4_backup.zip",
+      "bytes": 463764396,
+      "sha256": "aef854273a9ed720bdd5b335b77617f6617b880d350fd81a970b2f5c4bd944b0"
+    },
+    {
+      "path": "hw4_e12_results.zip",
+      "bytes": 241486,
+      "sha256": "4aa480f7c47e3a45ca20f51c94b29c82c032f09ed8534d8c7756866a897941cb"
+    },
+    {
+      "path": "hw4_results.zip",
+      "bytes": 1542725,
+      "sha256": "dd6e4f46da0c94834a44009c6cb3114cb6bf9dc48fa5e290639748b6047e6385"
+    },
+    {
+      "path": "hw4_submissions.zip",
+      "bytes": 23439,
+      "sha256": "1c3d8d12ff0a857fb0467de2d7a11eb0d146d8425bc537ab531f1bd857162bcc"
+    },
+    {
+      "path": "submission_2_fewshot.csv",
+      "bytes": 38368,
+      "sha256": "b596ff0349fd7c014fc2d6151864c0a0fb3e6c8ea3472939aa3e69719f094e5d"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 465,
+      "sha256": "b198c698891bb9313035698def09b690a2d8cb8890c30e85fa4a48d09d892691"
+    }
+  ],
+  "archives": {
+    "hw4_results_final.zip": {
+      "files": 2168,
+      "uncompressed_bytes": 4599985,
+      "safe_paths": true
+    },
+    "hw4_mamay_local_results.zip": {
+      "files": 1247,
+      "uncompressed_bytes": 2964716,
+      "safe_paths": true
+    },
+    "hw4_mamay_adapter.zip": {
+      "files": 9,
+      "uncompressed_bytes": 158519122,
+      "safe_paths": true
+    },
+    "hw4_ensemble_results.zip": {
+      "files": 229,
+      "uncompressed_bytes": 387929,
+      "safe_paths": true
+    },
+    "hw4_backup.zip": {
+      "files": 43,
+      "uncompressed_bytes": 597887325,
+      "safe_paths": true
+    },
+    "hw4_e12_results.zip": {
+      "files": 209,
+      "uncompressed_bytes": 662139,
+      "safe_paths": true
+    },
+    "hw4_results.zip": {
+      "files": 1717,
+      "uncompressed_bytes": 3773715,
+      "safe_paths": true
+    },
+    "hw4_submissions.zip": {
+      "files": 2,
+      "uncompressed_bytes": 41179,
+      "safe_paths": true
+    }
+  },
+  "notebooks": {
+    "first.ipynb": {
+      "cells": 56,
+      "code_cells": 34,
+      "saved_error_cells": []
+    },
+    "notebook5224e9e120.ipynb": {
+      "cells": 57,
+      "code_cells": 35,
+      "saved_error_cells": [
+        48
+      ]
+    },
+    "third.ipynb": {
+      "cells": 37,
+      "code_cells": 23,
+      "saved_error_cells": []
+    },
+    "second.ipynb": {
+      "cells": 13,
+      "code_cells": 10,
+      "saved_error_cells": []
+    }
+  },
+  "roles": {
+    "notebook5224e9e120.ipynb": "Original full Kaggle training and E01-E08 evaluation, incomplete initial test inference.",
+    "first.ipynb": "Recovers the same Gemma adapter and completes submission_1.",
+    "third.ipynb": "E12 training-only retrieval, validation gate and final single-model submission.",
+    "second.ipynb": "Historical E10 Gemma/Mamay ensemble. Excluded from submitted inference and preserved in local_archive."
+  },
+  "preserved_directory": "local_archive",
+  "secret_scan_findings": [],
+  "secret_scan_scope": "All original notebooks including outputs, text members of every ZIP, tracked files and reachable historical blobs. No values logged.",
+  "largest_reachable_git_blob": {
+    "path": "Homework_4.ipynb",
+    "bytes": 221913,
+    "oid": "7ada8e7d7f6c16eb603b51e51890a3b25ca792af"
+  },
+  "git_observation": "Only initial commit on main. Codex snapshot refs exist. git count-objects reports a 386 MiB temporary object. Git objects were preserved."
+}

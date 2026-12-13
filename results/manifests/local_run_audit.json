@@ -1,0 +1,58 @@
+[
+  {
+    "experiment": "E01",
+    "model": "google/gemma-3-4b-it",
+    "cached_rows": 306,
+    "expected_rows": 306,
+    "complete": true,
+    "correct": 134
+  },
+  {
+    "experiment": "E02",
+    "model": "google/gemma-3-4b-it",
+    "cached_rows": 284,
+    "expected_rows": 306,
+    "complete": false,
+    "correct": null
+  },
+  {
+    "experiment": "E04",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "cached_rows": 306,
+    "expected_rows": 306,
+    "complete": true,
+    "correct": 87
+  },
+  {
+    "experiment": "E05",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "cached_rows": 306,
+    "expected_rows": 306,
+    "complete": true,
+    "correct": 248
+  },
+  {
+    "experiment": "E06",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "cached_rows": 306,
+    "expected_rows": 306,
+    "complete": true,
+    "correct": 235
+  },
+  {
+    "experiment": "E07",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "cached_rows": 306,
+    "expected_rows": 306,
+    "complete": true,
+    "correct": 287
+  },
+  {
+    "experiment": "E08",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "cached_rows": 306,
+    "expected_rows": 306,
+    "complete": true,
+    "correct": 159
+  }
+]

@@ -1,0 +1,12 @@
+{
+  "k": 1,
+  "n": 306,
+  "baseline_correct": 287,
+  "boosted_correct": 288,
+  "baseline_accuracy": 0.9379084967320261,
+  "boosted_accuracy": 0.9411764705882353,
+  "corrected": 5,
+  "broken": 4,
+  "selected": 58,
+  "gain_pp": 0.32679738562091387
+}

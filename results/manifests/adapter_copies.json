@@ -1,0 +1,80 @@
+[
+  {
+    "path": "local_archive/hw4_backup/checkpoints/full/distilled/adapter",
+    "model": "google/gemma-3-4b-it",
+    "sha256": "bff7dbb6d4127927640bbd19e1a60582b2b93527a6aa24e797603d81fcf43014",
+    "matches_original_gemma": true
+  },
+  {
+    "path": "local_archive/hw4_backup/checkpoints/full/distilled/checkpoint-100",
+    "model": "google/gemma-3-4b-it",
+    "sha256": "bff7dbb6d4127927640bbd19e1a60582b2b93527a6aa24e797603d81fcf43014",
+    "matches_original_gemma": true
+  },
+  {
+    "path": "local_archive/hw4_backup/checkpoints/full/distilled/checkpoint-80",
+    "model": "google/gemma-3-4b-it",
+    "sha256": "829c0a4fc1e3bae2f394b5c6b65c2d3b5cef2cfe81bedaba7244ee768e22719a",
+    "matches_original_gemma": false
+  },
+  {
+    "path": "local_archive/checkpoints/full/distilled/adapter",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "sha256": "a3219dc69d6f8a2d0dfed8d320f80e8bfc7396a714b722e92ba2d5735d625b59",
+    "matches_original_gemma": false
+  },
+  {
+    "path": "local_archive/checkpoints/full/distilled/checkpoint-100",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "sha256": "a3219dc69d6f8a2d0dfed8d320f80e8bfc7396a714b722e92ba2d5735d625b59",
+    "matches_original_gemma": false
+  },
+  {
+    "path": "local_archive/checkpoints/full/distilled/checkpoint-80",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "sha256": "02e2259160a3af467d3be92c01c3d38b7232a3af3b3d67586a279b27b7887ebe",
+    "matches_original_gemma": false
+  },
+  {
+    "path": "local_archive/checkpoints/smoke/distilled/checkpoint-2",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "sha256": "2ab347247a1cb86a8c1d68541f155fb73cbb66774e87e7080f7e3d81563b8977",
+    "matches_original_gemma": false
+  },
+  {
+    "path": "local_archive/checkpoints/smoke/distilled/adapter",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "sha256": "2ab347247a1cb86a8c1d68541f155fb73cbb66774e87e7080f7e3d81563b8977",
+    "matches_original_gemma": false
+  },
+  {
+    "path": "results/private/kaggle/checkpoints/full/distilled/adapter",
+    "model": "google/gemma-3-4b-it",
+    "sha256": "bff7dbb6d4127927640bbd19e1a60582b2b93527a6aa24e797603d81fcf43014",
+    "matches_original_gemma": true
+  },
+  {
+    "path": "local_archive/hw4_backup.zip!checkpoints/full/distilled/checkpoint-80",
+    "model": "google/gemma-3-4b-it",
+    "sha256": "829c0a4fc1e3bae2f394b5c6b65c2d3b5cef2cfe81bedaba7244ee768e22719a",
+    "matches_original_gemma": false
+  },
+  {
+    "path": "local_archive/hw4_backup.zip!checkpoints/full/distilled/adapter",
+    "model": "google/gemma-3-4b-it",
+    "sha256": "bff7dbb6d4127927640bbd19e1a60582b2b93527a6aa24e797603d81fcf43014",
+    "matches_original_gemma": true
+  },
+  {
+    "path": "local_archive/hw4_backup.zip!checkpoints/full/distilled/checkpoint-100",
+    "model": "google/gemma-3-4b-it",
+    "sha256": "bff7dbb6d4127927640bbd19e1a60582b2b93527a6aa24e797603d81fcf43014",
+    "matches_original_gemma": true
+  },
+  {
+    "path": "local_archive/hw4_mamay_adapter.zip!checkpoints/full/distilled/adapter",
+    "model": "INSAIT-Institute/MamayLM-Gemma-3-4B-IT-v1.0",
+    "sha256": "a3219dc69d6f8a2d0dfed8d320f80e8bfc7396a714b722e92ba2d5735d625b59",
+    "matches_original_gemma": false
+  }
+]
