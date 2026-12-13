@@ -6,8 +6,6 @@ Open [Homework_4.ipynb](Homework_4.ipynb) for the complete implementation. The f
 
 [Published adapter on Hugging Face](https://huggingface.co/Marko-Zenon/Gemma-3-4B-IT-Ukrainian-Math-LoRA)
 
-The student independently writes [report.md](report.md). Its current contents are the original template. AI assistance contributed to implementation, debugging, technical documentation and repository auditing. The student should disclose that assistance according to the assignment's disclosure requirements.
-
 ## Files
 
 ~~~text
